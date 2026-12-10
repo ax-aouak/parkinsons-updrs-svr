@@ -1,0 +1,9 @@
+,value
+rows,5875.0
+columns,22.0
+patients,42.0
+recordings_per_patient_min,101.0
+recordings_per_patient_mean,139.9
+recordings_per_patient_max,168.0
+missing_values,0.0
+duplicated_rows,0.0
